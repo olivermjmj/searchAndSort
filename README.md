@@ -214,7 +214,9 @@ Additional tests were performed to demonstrate sorting stability and the impact 
 
 ## 8. Visualization
 
-Visualizations are planned to demonstrate the following concepts.
+Open [docs/index.html](docs/index.html) in a modern browser. The visualizer runs offline without installation or a build step. For GitHub Pages, choose the repository branch and the /docs publishing folder.
+
+Select an algorithm and dataset, then play, pause, or step in either direction. The timeline restores the product order, statistics, Java source highlight and recursive state at each step. Use the stability test to follow Hoodie and Jeans, or open Comparison to inspect the measured Java results alongside theoretical complexity.
 
 | Algorithm | Visualization Focus |
 |---|---|
